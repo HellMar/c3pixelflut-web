@@ -12,4 +12,4 @@ Wir freuen uns euch kennen zu lernen.
 **Wo? [Hier!](/where)**
 :::
 
-**In case of Pixel-Panic: [CALL DECT PIXL \(7495\)](tel:7495)**
+**In case of Pixel-Panic: [CALL DECT PIXE \(7493\)](tel:7493)**
