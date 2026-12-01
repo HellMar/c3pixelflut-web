@@ -17,7 +17,7 @@ Den findest du hier [Server Source](https://github.com/bits0rcerer/wellenbrecher
 **Wie kann ich etwas zur Website beitragen?**
 Feel free to support us. [Source](https://github.com/HellMar/c3pixelflut-web)
 
-**In case of Pixel-Panic: [CALL DECT PIXL \(7495\)](tel:7495)**
+**In case of Pixel-Panic: [CALL DECT PIXE \(7493\)](tel:7493)**
 
 
 ## **English**
@@ -37,4 +37,4 @@ You can find it here: [Server Source](https://github.com/bits0rcerer/wellenbrech
 **How can I contribute to the website?**
 Feel free to support us. [Source](https://github.com/HellMar/c3pixelflut-web)
 
-**In case of Pixel-Panic: [CALL DECT PIXL \(7495\)](tel:7495)**
+**In case of Pixel-Panic: [CALL DECT PIXE \(7493\)](tel:7493)**
