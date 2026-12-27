@@ -9,7 +9,7 @@ Infos folgen vor Ort.
 Wir haben Verbindungen aus dem WLAN blockiert, um das WLAN für alle halbwegs nutzbar zu halten. Bitte nutzt das verkabelte Netzwerk.
 
 **IPv6?**
-Infos folgen vor Ort.
+Ja, und zwar ausschließlich! Der Server ist nur per IPv6 erreichbar.
 
 **Wo finde ich den Quellcode des Servers?**
 Den findest du hier [Server Source](https://github.com/bits0rcerer/wellenbrecher)
@@ -29,7 +29,7 @@ Will be updated on site.
 We’ve blocked Wi-Fi connections so that the wireless network remains reasonably usable for everyone. Please use the wired network.
 
 **IPv6?**
-Will be updated on site.
+Yes, exclusively! The server is reachable via IPv6 only.
 
 **Where can I find the server’s source code?**
 You can find it here: [Server Source](https://github.com/bits0rcerer/wellenbrecher)

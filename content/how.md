@@ -1,7 +1,9 @@
 # Wie?
 
 ### Server
-Hosts & Ports geben wir vor Ort bekannt.
+Den Server erreicht ihr unter **flood.c3pixelflut.de** auf TCP-Port **1337**.
+
+**Nur IPv6!** Ohne IPv6 kein Pixelflut.
 
 <font size="5" style="color:red;">⚠️ Verbindungen aus dem WLAN werden blockiert️⚠️</font>
 
@@ -28,8 +30,7 @@ import sys
 import socket
 from PIL import Image
 
-sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-sock.connect((sys.argv[1], int(sys.argv[2])))
+sock = socket.create_connection((sys.argv[1], int(sys.argv[2])))
 
 def pixel(x, y, r, g, b, a=255):
     if a == 255:
@@ -47,5 +48,5 @@ for x in range(w):
 
 #### Aufruf
 ``` bash
-python3 client.py <host> <port> picture.png
+python3 client.py flood.c3pixelflut.de 1337 picture.png
 ```
