@@ -11,6 +11,8 @@ Den Server erreicht ihr unter **flood.c3pixelflut.de** auf TCP-Port **1337**.
 
 Die Statistiken zu unserem Server findest du unter **[dashboard.c3pixelflut.de](https://dashboard.c3pixelflut.de)**
 
+Wer's genauer wissen will: **[Detaillierte Statistiken](https://dashboard.c3pixelflut.de/d/pixelflut-nerd/nerd-stats)**
+
 ### Befehle
 
 ```
